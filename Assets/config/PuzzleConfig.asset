@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d730209eeec3e4afe97892248efe7ea7, type: 3}
+  m_Name: PuzzleConfig
+  m_EditorClassIdentifier: Assembly-CSharp::PuzzleConfig
+  minRadius: 3
+  maxRadius: 6
+  pieceSpacingMultiplier: 1.4
+  snapThreshold: 1
+  magneticRange: 1
+  magneticStrength: 5
+  enableMagnetic: 1
+  normalColor: {r: 1, g: 1, b: 1, a: 1}
+  highlightColor: {r: 0.60784316, g: 0.5019608, b: 0.90588236, a: 1}
+  wrongPlacementColor: {r: 0.74509805, g: 0.18039216, b: 0.1882353, a: 1}
+  slotParticleColor: {r: 1, g: 0.88235295, b: 0.42352942, a: 1}
+  slotParticleSize: 0.2
+  slotParticleSpeed: 0.5
+  slotParticleLifetime: 1
+  slotParticleRate: 20
+  slotParticleRadius: 0.5
+  slotColliderRadius: 0.5
+  slotParticleShape: 10
+  glowColor: {r: 1, g: 0.88235295, b: 0.42352942, a: 1}
+  glowThickness: 7
+  glowBrightness: 1.4
+  shakeDuration: 0.2
+  shakeMagnitude: 0.06

@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37b75da61eb7943d9bbec52a91573507, type: 3}
+  m_Name: PuzzleLayout_level01
+  m_EditorClassIdentifier: Assembly-CSharp::PuzzleLayoutConfig
+  pieces:
+  - pieceID: 0
+    correctPosition: {x: -2.57, y: 1.18, z: 0}
+  - pieceID: 1
+    correctPosition: {x: -1.425, y: 1.036, z: 0}
+  - pieceID: 2
+    correctPosition: {x: -1.57, y: -1.34, z: 0}
+  - pieceID: 3
+    correctPosition: {x: -2.71, y: -1.35, z: 0}
+  - pieceID: 4
+    correctPosition: {x: -1.42, y: -0.26, z: 0}
+  - pieceID: 5
+    correctPosition: {x: -2.71, y: -0.11, z: 0}
+  - pieceID: 6
+    correctPosition: {x: -0.28, y: 1.19, z: 0}
+  - pieceID: 7
+    correctPosition: {x: 0.01, y: -0.11, z: 0}
+  - pieceID: 8
+    correctPosition: {x: -0.27, y: -1.35, z: 0}
+  - pieceID: 9
+    correctPosition: {x: 1.02, y: 1.05, z: 0}
+  - pieceID: 10
+    correctPosition: {x: 1.3, y: -0.24, z: 0}
+  - pieceID: 11
+    correctPosition: {x: 1.16, y: -1.33, z: 0}
+  - pieceID: 12
+    correctPosition: {x: 2.31, y: 1.2, z: 0}
+  - pieceID: 13
+    correctPosition: {x: 2.43, y: -0.09, z: 0}
+  - pieceID: 14
+    correctPosition: {x: 2.43, y: -1.33, z: 0}

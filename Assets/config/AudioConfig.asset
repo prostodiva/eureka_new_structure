@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ba6072568ce94279ba7f2ec04cea266, type: 3}
+  m_Name: AudioConfig
+  m_EditorClassIdentifier: Assembly-CSharp::AudioConfig
+  clickClip: {fileID: 8300000, guid: a5e18cfb5f40f4ae68e36a37f5691136, type: 3}
+  clickVolume: 1
+  successClip: {fileID: 8300000, guid: 86a3a4b20bf4d4a2da79d2323d508545, type: 3}
+  successVolume: 1
+  failClip: {fileID: 8300000, guid: 5f4d5eb0e4c8b49c494bc64c8de0b513, type: 3}
+  failVolume: 0.5
