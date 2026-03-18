@@ -6,3 +6,5 @@ UserSettings/
 *.csproj
 *.slnLogs/
 UserSettings/
+.DS_Store
+.idea/
