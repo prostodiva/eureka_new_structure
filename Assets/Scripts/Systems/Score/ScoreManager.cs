@@ -9,8 +9,7 @@ public class ScoreManager : MonoBehaviour, IScore
     [SerializeField] VoidEvent addScoreEvent;
     [SerializeField] VoidEvent scoreChangedEvent;
     [SerializeField] VoidEvent finalScoreEvent; 
-    [SerializeField] int scoreAmount = 10; 
-    [SerializeField] int levelBonusAmount = 100; 
+    [SerializeField] ScoreConfig scoreConfig;
     public int currentScore { get; private set; } 
     public int levelBonus { get; private set; }  
 	public static ScoreManager Instance { get; private set; }
@@ -45,7 +44,7 @@ public class ScoreManager : MonoBehaviour, IScore
 
     void AddScore()
     {
-        AddScore(scoreAmount);
+        AddScore(scoreConfig.scoreAmount);
     }
     public void AddScore(int amount)
     {
@@ -60,7 +59,7 @@ public class ScoreManager : MonoBehaviour, IScore
    
     void AddLevelBonus()
     {
-        levelBonus += levelBonusAmount;
-        AddScore(levelBonusAmount);
+        levelBonus += scoreConfig.levelBonusAmount;
+        AddScore(scoreConfig.levelBonusAmount);
     }
 }

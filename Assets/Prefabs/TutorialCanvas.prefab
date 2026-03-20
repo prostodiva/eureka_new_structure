@@ -181,8 +181,8 @@ RectTransform:
   m_Children:
   - {fileID: 6554716767091246311}
   - {fileID: 1782651386885314315}
-  - {fileID: 984550673895641689}
   - {fileID: 687769764824948424}
+  - {fileID: 984550673895641689}
   m_Father: {fileID: 7977805788859343961}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -355,7 +355,7 @@ GameObject:
   - component: {fileID: 7173176949617778948}
   - component: {fileID: 7652214127876518116}
   m_Layer: 5
-  m_Name: direction
+  m_Name: DragAndDrop
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
