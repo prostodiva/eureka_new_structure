@@ -5,7 +5,6 @@ public class ScoreUI : MonoBehaviour
 {
     [SerializeField] VoidEvent scoreChangedEvent;
     [SerializeField] TextMeshProUGUI scoreText;
-    [SerializeField] ScoreManager scoreManager;
 
     void OnEnable()
     {
@@ -19,6 +18,6 @@ public class ScoreUI : MonoBehaviour
 
     void UpdateUI()
     {
-        scoreText.text = scoreManager.currentScore.ToString();
+        scoreText.text = ServiceLocator.Get<IScore>().currentScore.ToString();
     }
 }

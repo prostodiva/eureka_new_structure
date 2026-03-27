@@ -64,12 +64,12 @@ public class LevelManager : MonoBehaviour, ILevelManager
 
     public void LoadGame()
     {
-        currentLevelIndex = 0;
         SceneManager.LoadScene(levelConfig.levels[currentLevelIndex]);
     }
 
     public void LoadMainMenu()
     {
+        ServiceLocator.Get<IScore>().ResetScore();
         SceneManager.LoadScene(levelConfig.menuSceneName);
     }
 

@@ -92,7 +92,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 38.2
+  m_fontSize: 40.4
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -185,8 +185,7 @@ MonoBehaviour:
   addScoreEvent: {fileID: 11400000, guid: cd3ba33621e774af897aba51c664c3ad, type: 2}
   scoreChangedEvent: {fileID: 11400000, guid: ecad8b6dfbca146e9a30cc7d3ebbac77, type: 2}
   finalScoreEvent: {fileID: 11400000, guid: c56bc3966f1b7473e949026ad7f6f7d5, type: 2}
-  scoreAmount: 10
-  levelBonusAmount: 100
+  scoreConfig: {fileID: 11400000, guid: 85776db60e836467da3f2a9b166ae106, type: 2}
 --- !u!1 &5054310015925314598
 GameObject:
   m_ObjectHideFlags: 0

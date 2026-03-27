@@ -514,119 +514,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1001 &926673193
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 1487585951665427156, guid: 1690c070a451545c3b0d7aac570f004d, type: 3}
-      propertyPath: scoreManager
-      value: 
-      objectReference: {fileID: 1580508945}
-    - target: {fileID: 2492866245728262670, guid: 1690c070a451545c3b0d7aac570f004d, type: 3}
-      propertyPath: m_Pivot.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2492866245728262670, guid: 1690c070a451545c3b0d7aac570f004d, type: 3}
-      propertyPath: m_Pivot.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2492866245728262670, guid: 1690c070a451545c3b0d7aac570f004d, type: 3}
-      propertyPath: m_AnchorMax.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2492866245728262670, guid: 1690c070a451545c3b0d7aac570f004d, type: 3}
-      propertyPath: m_AnchorMax.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2492866245728262670, guid: 1690c070a451545c3b0d7aac570f004d, type: 3}
-      propertyPath: m_AnchorMin.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2492866245728262670, guid: 1690c070a451545c3b0d7aac570f004d, type: 3}
-      propertyPath: m_AnchorMin.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2492866245728262670, guid: 1690c070a451545c3b0d7aac570f004d, type: 3}
-      propertyPath: m_SizeDelta.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2492866245728262670, guid: 1690c070a451545c3b0d7aac570f004d, type: 3}
-      propertyPath: m_SizeDelta.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2492866245728262670, guid: 1690c070a451545c3b0d7aac570f004d, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2492866245728262670, guid: 1690c070a451545c3b0d7aac570f004d, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2492866245728262670, guid: 1690c070a451545c3b0d7aac570f004d, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2492866245728262670, guid: 1690c070a451545c3b0d7aac570f004d, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2492866245728262670, guid: 1690c070a451545c3b0d7aac570f004d, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2492866245728262670, guid: 1690c070a451545c3b0d7aac570f004d, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2492866245728262670, guid: 1690c070a451545c3b0d7aac570f004d, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2492866245728262670, guid: 1690c070a451545c3b0d7aac570f004d, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2492866245728262670, guid: 1690c070a451545c3b0d7aac570f004d, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2492866245728262670, guid: 1690c070a451545c3b0d7aac570f004d, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2492866245728262670, guid: 1690c070a451545c3b0d7aac570f004d, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2492866245728262670, guid: 1690c070a451545c3b0d7aac570f004d, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2932606781099900006, guid: 1690c070a451545c3b0d7aac570f004d, type: 3}
-      propertyPath: m_Name
-      value: LearningOutcomePanel
-      objectReference: {fileID: 0}
-    - target: {fileID: 2932606781099900006, guid: 1690c070a451545c3b0d7aac570f004d, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4747432108869113875, guid: 1690c070a451545c3b0d7aac570f004d, type: 3}
-      propertyPath: generateButton
-      value: 
-      objectReference: {fileID: 28396695}
-    - target: {fileID: 6211964858497701666, guid: 1690c070a451545c3b0d7aac570f004d, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
-      value: 
-      objectReference: {fileID: 1754536821}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 1690c070a451545c3b0d7aac570f004d, type: 3}
 --- !u!114 &1016976185 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 8698298297299986767, guid: ec3e01d8cabb04b2792b2adc133beaed, type: 3}
@@ -924,7 +811,7 @@ SpriteRenderer:
   m_SortingLayer: 1
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1809562208954038553, guid: b75e2a0ecd8cb4724abadbb9642f1577, type: 3}
+  m_Sprite: {fileID: 2938697544798085398, guid: d1663eef559a1405b8000df776f63416, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -944,7 +831,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.63, y: 0.61, z: 1}
+  m_LocalScale: {x: 1.05, y: 0.88, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -2231,5 +2118,4 @@ SceneRoots:
   - {fileID: 883066177807876170}
   - {fileID: 1182959628239305783}
   - {fileID: 1208626912}
-  - {fileID: 926673193}
   - {fileID: 1045389882462256506}

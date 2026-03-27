@@ -16,13 +16,7 @@ public class ScoreManager : MonoBehaviour, IScore
 
 	void Awake()
 	{
-        if (Instance != null && Instance != this)
-        {
-            Destroy(gameObject); 
-            return;
-        }
-        Instance = this;
-        DontDestroyOnLoad(gameObject); 
+      
     }
 
     void OnEnable()
@@ -62,4 +56,11 @@ public class ScoreManager : MonoBehaviour, IScore
         levelBonus += scoreConfig.levelBonusAmount;
         AddScore(scoreConfig.levelBonusAmount);
     }
+
+	public void ResetScore()
+	{
+    	currentScore = 0;
+    	levelBonus = 0;
+    	scoreChangedEvent.Raise(); 
+	}
 }
